@@ -61,6 +61,12 @@
   - `configmap-web.yaml`
 - Скриншот вывода `curl` или браузера
 
+
+### Решение
+
+<img src = "img/1.jpg" width = 100%>
+<img src = "img/2.jpg" width = 100%>
+
 ---
 ## **Задание 2: Настройка HTTPS с Secrets**  
 ### **Задача**  
@@ -81,6 +87,13 @@ openssl req -x509 -nodes -days 365 -newkey rsa:2048 \
   - `secret-tls.yaml`
   - `ingress-tls.yaml`
 - Скриншот вывода `curl -k`
+
+
+### Решение
+
+<img src = "img/3.jpg" width = 100%>
+<img src = "img/4.jpg" width = 100%>
+
 
 ---
 ## **Задание 3: Настройка RBAC**  
