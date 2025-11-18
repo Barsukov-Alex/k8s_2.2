@@ -121,6 +121,22 @@ openssl x509 -req -in developer.csr -CA {CA серт вашего кластер
 - Команды генерации сертификатов
 - Скриншот проверки прав (`kubectl get pods --as=developer`)
 
+
+#### Решение
+
+
+```
+kubectl config use-context microk8s
+kubectl config set-credentials user --client-certificate=developer.crt --client-key=developer.key --embed-certs=true
+
+kubectl config set-context user --cluster=microk8s-cluster --user=user
+kubectl config use-context user
+kubectl get pods --as=user -n netology
+```
+<img src = "img/5.jpg" width = 100%>
+<img src = "img/6.jpg" width = 100%>
+<img src = "img/7.jpg" width = 100%>
+<img src = "img/8.jpg" width = 100%>
 ---
 ## Шаблоны манифестов с учебными комментариями
 ### **1. Deployment с ConfigMap (nginx + multitool)**
