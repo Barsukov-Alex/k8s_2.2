@@ -137,6 +137,11 @@ kubectl get pods --as=user -n netology
 <img src = "img/6.jpg" width = 100%>
 <img src = "img/7.jpg" width = 100%>
 <img src = "img/8.jpg" width = 100%>
+
+
+
+
+
 ---
 ## Шаблоны манифестов с учебными комментариями
 ### **1. Deployment с ConfigMap (nginx + multitool)**
